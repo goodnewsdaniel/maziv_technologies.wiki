@@ -1,0 +1,2 @@
+All Rights Reserved. Maziv Technologies Limited
+[Maziv_technologies_Bold_Logo-removebg-preview](https://github.com/goodnewsdaniel/maziv_technologies/assets/57202178/2422bd2b-7a33-42c7-a88f-0f7e7039f985)
